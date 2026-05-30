@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Log Analytics Dashboard</title>
+</head>
+
+<body>
+
+<h1>Real-Time Log Analytics</h1>
+
+<h2>Status Counts</h2>
+
+{{ status_table|safe }}
+
+<hr>
+
+<h2>Top URLs</h2>
+
+{{ url_table|safe }}
+
+<hr>
+
+<h2>Top IPs</h2>
+
+{{ ip_table|safe }}
+
+</body>
+</html>
