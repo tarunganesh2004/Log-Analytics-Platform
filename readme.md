@@ -222,8 +222,8 @@ Recommended:
 Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd log-analytics-platform
+git clone <https://github.com/tarunganesh2004/Log-Analytics-Platform.git>
+cd Log-Analytics-Platform
 ```
 
 Install dependencies:
